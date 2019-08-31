@@ -1,1 +1,1 @@
-Welcome to the TikiTorch wiki!
+TikiTorch is a set of .NET projects that provide a variety of methods & techniques for running shellcode payloads.
