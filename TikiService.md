@@ -1,1 +1,1 @@
-Coming soon.
+TikiService is a .NET Service Binary to be used in conjunction with the Service Control Manager (e.g. PsExec).  The target binary and shellcode are embedded in `App.config` and copied to the remote system along with the service binary.
