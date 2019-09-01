@@ -5,7 +5,6 @@
 
 ### Usage
 ```
-beacon> help tikiexec
 Copy a TikiTorch payload to the remote target
 and execute it using the Service Control Manager.
 
@@ -19,7 +18,6 @@ Use: tikiexec [target] [listener] [x64|x86] [binary]
 
 ### Usage
 ```
-beacon> help tikilateral
 Execute a TikiTorch payload on the remote target using
 the specified payload type and code execution method.
 
@@ -27,6 +25,7 @@ Use: tikilateral [target] [listener] [x64|x86] [binary] [payload] [method]
 
      Payloads: powershell
                msbuild
+               workflowcompiler
 
      Methods: wmi:processcallcreate
               dcom:mmc20.application
