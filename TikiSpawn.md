@@ -1,6 +1,6 @@
 TikiSpawn was designed as a .NET Class Library to be used with [DotNetToJScript](https://github.com/tyranid/DotNetToJScript).  DotNetToJScript is a tool that generates JScript, VBScript and VBA to bootstrap an arbitrary .NET assembly and class.  This allows us to embed .NET assemblies in files like Office Macros and HTAs; XSL stylesheets to execute via `wmic`; SCT files to execute via `regsvr32` and so on.
 
-Unfortunately, the usefulness of this is waning since Microsoft started adding Defender signatures for it; and even made some changes in Windows 10 and up to prevent execution.
+Unfortunately, the usefulness of this is waning since Microsoft started adding Defender signatures for it; and even made some changes in newer versions of Windows 10 and up to prevent execution.
 
 ## Usage
 ### Constructor
