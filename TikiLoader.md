@@ -30,3 +30,21 @@ Duplicates the token of a SYSTEM process and uses `CreateProcessAsUser` to start
 
 ### (H/CRT/QUAPC)Elevated
 Uses `CreateProcessWithLogonW` with the Token Duplication UAC Bypass trick to create a new high integrity process.
+
+## Usage
+The default injection method in the TikiTorch projects is process hollowing. For instance:
+
+```c#
+var hollower = new Hollower();
+hollower.Hollow(binary, shellcode, ppid);
+```
+
+To use an alternate injection method, simply replace the above with something like:
+
+```c#
+Injector.CRTInject(binary, shellcode, ppid);
+```
+or
+```c#
+Injector.QUAPCInject(binary, shellcode, ppid);
+```
