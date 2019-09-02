@@ -16,17 +16,17 @@ This provides a fast and easy way to just take process injection code "off-the-s
 ## Methods
 These public methods utilise the same process injection code in the background but create the initial process in different ways depending on your needs and situation.
 
-### Hollow/CRTInject
+### Hollow/CRTInject/QUAPCInject
 Uses `CreateProcess` to start a process with PPID spoofing.
 
-### (H/CRT)WithoutPid
+### (H/CRT/QUAPC)WithoutPid
 Uses `CreateProcess` to start a process without PPID spoofing.  Useful when using with lateral movement where code exec happens in a different desktop session.
 
-### (H/CRT)As
+### (H/CRT/QUAPC)As
 Uses `CreateProcessWithLogonW` to start a process with the specified username and password. Uses logon type `LogonWithProfile`.
 
-### (H/CRT)AsSystem
+### (H/CRT/QUAPC)AsSystem
 Duplicates the token of a SYSTEM process and uses `CreateProcessAsUser` to start a process as SYSTEM.
 
-### (H/CRT)Elevated
+### (H/CRT/QUAPC)Elevated
 Uses `CreateProcessWithLogonW` with the Token Duplication UAC Bypass trick to create a new high integrity process.
