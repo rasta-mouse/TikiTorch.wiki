@@ -8,7 +8,10 @@ This provides a fast and easy way to just take process injection code "off-the-s
 `Hollower.cs` starts a new process, and uses the `ZwUnmapViewOfSection`/`ZwMapViewOfSection`/`ResumeThread` pattern to copy and run shellcode within that process.  It exposes several public methods such as `Hollow`, `HollowWithoutPid` and `HollowAs`.
 
 ## Create Remote Thread
-`Injector.cs` starts a new process, and uses the `VirtualAllocEx`/`WriteProcessMemory`/`CreateRemoteThread` pattern to copy and run shellcode within that process.  It exposes several public methods such as `CRTInject`, `CRTInjectWithoutPid` and `CRTInjectAs`.
+`Injector.cs` starts a new process, and uses the `VirtualAllocEx`/`WriteProcessMemory`/`QueueUserAPC`/`ResumeThread` pattern to copy and run shellcode within that process.  It exposes several public methods such as `CRTInject`, `CRTInjectWithoutPid` and `CRTInjectAs`.
+
+## QueueUserAPC
+`Injector.cs` starts a new process, and uses the `VirtualAllocEx`/`WriteProcessMemory`/`CreateRemoteThread` pattern to copy and run shellcode within that process.  It exposes several public methods such as `QUAPCInject`, `QUAPCInjectWithoutPid` and `QUAPCInjectAs`.
 
 ## Methods
 These public methods utilise the same process injection code in the background but create the initial process in different ways depending on your needs and situation.
